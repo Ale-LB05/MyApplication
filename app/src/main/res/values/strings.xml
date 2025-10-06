@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="frase1">Pedido Android!</string>
+    <string name="frase2">Bienvenido a mi App!</string>
+    <string name="frase3">Gracias por usar la app!</string>
+
+</resources>
